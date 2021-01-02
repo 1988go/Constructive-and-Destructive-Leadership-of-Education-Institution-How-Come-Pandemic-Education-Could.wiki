@@ -1,0 +1,1 @@
+[Constructive and Destructive Leadership of Education Institution: How Come (Pandemic Education Could Be Reflected from the Discussion)](https://dx.doi.org/10.2139/ssrn.3756631)Welcome to the Constructive-and-Destructive-Leadership-of-Education-Institution-How-Come-Pandemic-Education-Could wiki!
